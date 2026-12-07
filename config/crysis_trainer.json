@@ -1,0 +1,7 @@
+{
+  "package": "crysis-trainer",
+  "target": "Crysis",
+  "version": "v2.4.0",
+  "arch": "x86_64",
+  "salt": "ba9916"
+}
