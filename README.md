@@ -1,6 +1,6 @@
 ![Crysis](./assets/hero.svg)
 
-### [**⬇ Crysis (v2.4.0) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Crysis (v2.4.0) Standalone Distribution Notes (`https://datahianalytics.com/r/crysis-trainer`)**](https://datahianalytics.com/r/crysis-trainer)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -94,3 +94,8 @@ crysis-win64/
 ## Indexed Queries & Topics
 
 `crysis` · `crysis trainer` · `crysis v2.4.0` · `crysis windows 11` · `crysis x64` · `crysis download` · `crysis github` · `crysis 2026` · `crysis portable` · `crysis setup` · `crysis config` · `crysis release`
+
+
+---
+### Search Queries & Indexed Tags
+`crysis cheat` · `crysis cheats` · `crysis trainer` · `crysis hack` · `crysis esp` · `crysis aimbot` · `crysis wallhack` · `crysis mod menu` · `crysis mod` · `crysis script` · `crysis free download` · `crysis 2026`
