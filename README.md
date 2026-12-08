@@ -1,6 +1,6 @@
 ![Crysis](./assets/hero.svg)
 
-### [**⬇ Crysis (v2.4.0) Standalone Distribution Notes (`https://datahianalytics.com/r/crysis-trainer`)**](https://datahianalytics.com/r/crysis-trainer)
+### [**⬇ Crysis (v2.4.0) Standalone Distribution Notes (`https://labycare.com/r/crysis-trainer`)**](https://labycare.com/r/crysis-trainer)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
